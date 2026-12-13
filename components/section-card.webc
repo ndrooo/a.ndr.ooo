@@ -17,7 +17,7 @@
     }
 
     :host:has(a:focus-visible) {
-        background-color: var(--faint-highlight);
+        background-color: var(--raised-subtle);
     }
 
     :host:hover:has(a:focus-visible) {
