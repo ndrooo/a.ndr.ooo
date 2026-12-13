@@ -13,7 +13,15 @@
     }
 
     :host:hover {
-        background-color: var(--surface);
+        background-color: var(--raised-medium);
+    }
+
+    :host:has(a:focus-visible) {
+        background-color: var(--faint-highlight);
+    }
+
+    :host:hover:has(a:focus-visible) {
+        background-color: var(--raised-medium);
     }
 
     :host:first-of-type {

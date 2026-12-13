@@ -1,47 +1,49 @@
 * {
-	box-sizing: border-box;
+    box-sizing: border-box;
 }
 
 :root {
-	--background: #0a0a0a;
-	--surface: #222;
-	--surface-darker: #000;
-	--foreground: #ccc;
-	--link: #999;
-	--accent: #3a625b;
-	--heading: hsl(170, 26%, 43%);
+    --background: #0a0a0a;
+    --raised-subtle: #101010;
+    --raised-medium: #141414;
+    --raised-strong: #222222;
+    --lowered: #000;
+    --foreground: #ccc;
+    --link: #999;
+    --accent: #3a625b;
+    --heading: hsl(170, 26%, 43%);
 
-	--scale-ratio: 1.5;
-	--s0: 1.15rem;
-	--s1: calc(var(--s0) * var(--scale-ratio));
-	--s2: calc(var(--s1) * var(--scale-ratio));
-	--s3: calc(var(--s2) * var(--scale-ratio));
+    --scale-ratio: 1.5;
+    --s0: 1.15rem;
+    --s1: calc(var(--s0) * var(--scale-ratio));
+    --s2: calc(var(--s1) * var(--scale-ratio));
+    --s3: calc(var(--s2) * var(--scale-ratio));
 
-	--font: 'Atkinson Next', sans-serif;
-	--font-mono: 'Atkinson Mono', monospace;
-	--font-heading: 'Fraunces', serif;
+    --font: "Atkinson Next", sans-serif;
+    --font-mono: "Atkinson Mono", monospace;
+    --font-heading: "Fraunces", serif;
 }
 
 body {
-	background-color: var(--background);
-	color: var(--foreground);
-	font-family: var(--font);
-	font-size: var(--s0);
-	line-height: var(--scale-ratio);
-	margin: 0 auto;
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font);
+    font-size: var(--s0);
+    line-height: var(--scale-ratio);
+    margin: 0 auto;
 }
 
 ::selection {
-	background-color: var(--accent);
-	color: var(--background);
+    background-color: var(--accent);
+    color: var(--background);
 }
 
 .content-box {
-	margin-inline: auto;
-	max-inline-size: 52rem;
-	padding-block-start: var(--s0);
-	padding-block-end: var(--s1);
-	padding-inline: clamp(var(--s0), 5vw, var(--s3));
+    margin-inline: auto;
+    max-inline-size: 52rem;
+    padding-block-start: var(--s0);
+    padding-block-end: var(--s1);
+    padding-inline: clamp(var(--s0), 5vw, var(--s3));
 }
 
 h1,
@@ -50,145 +52,152 @@ h3,
 h4,
 h5,
 h6 {
-	color: var(--heading);
-	hyphens: auto;
-	margin-block-start: 0;
-	margin-block-end: 0.5rem;
-	font-family: var(--font-heading);
-	font-variation-settings: "WONK" 1, "SOFT" 50, "opsz" 9;
+    color: var(--heading);
+    hyphens: auto;
+    margin-block-start: 0;
+    margin-block-end: 0.5rem;
+    font-family: var(--font-heading);
+    font-variation-settings:
+        "WONK" 1,
+        "SOFT" 50,
+        "opsz" 9;
 
-	&::selection {
-		background-color: var(--heading);
-		color: var(--background);
-	}
+    &::selection {
+        background-color: var(--heading);
+        color: var(--background);
+    }
 }
 
 h1 {
-	font-size: 2.25rem;
-	margin-block-end: 0;
+    font-size: 2.25rem;
+    margin-block-end: 0;
 }
 
 .subtitle {
-	margin-block-start: 0;
-	color: var(--link);
+    margin-block-start: 0;
+    color: var(--link);
 }
 
 nav {
-	border-bottom: 2px solid var(--accent);
-	display: flex;
-	flex-wrap: wrap;
-	gap: 0.6rem;
-	margin-block-end: 0.5rem;
+    border-bottom: 2px solid var(--accent);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-block-end: 0.5rem;
 
-	a {
-		line-height: 1.2;
-		font-weight: 450;
-		padding: 0.4rem;
-		text-decoration: none;
-	}
+    a {
+        line-height: 1.2;
+        font-weight: 450;
+        padding: 0.4rem;
+        text-decoration: none;
+    }
 }
 
 a {
-	color: var(--link);
-	outline: none;
-	text-decoration: underline 2px var(--accent);
-	transition: text-decoration-thickness 0.3s;
+    color: var(--link);
+    outline: none;
+    text-decoration: underline 2px var(--accent);
+    transition: text-decoration-thickness 0.3s;
 
-	&:hover {
-		background-color: var(--surface);
-		text-decoration-thickness: 3px;
-	}
+    &:hover {
+        background-color: var(--raised-strong);
+        text-decoration-thickness: 3px;
+    }
 
-	&:focus-visible {
-		background-color: var(--accent);
-		color: var(--background);
-		text-decoration-color: var(--background);
-	}
+    &:focus-visible {
+        background-color: var(--accent);
+        color: var(--background);
+        text-decoration-color: var(--background);
+    }
 
-	&::selection {
-		background-color: var(--link);
-	}
+    &::selection {
+        background-color: var(--link);
+    }
 }
 
 hr {
-	border: none;
-	border-block-end: 2px dashed var(--accent);
+    border: none;
+    border-block-end: 2px dashed var(--accent);
 }
 
 ul {
-	list-style-type: square;
-	padding-inline-start: 1.5rem;
+    list-style-type: square;
+    padding-inline-start: 1.5rem;
 
-	> li:has(:focus-visible)::marker {
-		color: var(--accent);
-	}
+    > li:has(:focus-visible)::marker {
+        color: var(--accent);
+    }
 }
 
 ul.lines {
-	padding: 0;
+    padding: 0;
 
-	> li {
-		list-style-type: none;
-		padding-block: 0.5rem;
-		padding-inline: 1rem;
+    > li {
+        list-style-type: none;
+        padding-block: 0.5rem;
+        padding-inline: 1rem;
 
-		&:not(:last-child) {
-			border-block-end: 2px groove var(--accent);
-		}
-	}
+        &:not(:last-child) {
+            border-block-end: 2px groove var(--accent);
+        }
+    }
 }
 
-table, td {
-	border: 1px solid var(--accent);
+table,
+td {
+    border: 1px solid var(--accent);
 }
 
 caption {
-	display: block;
+    display: block;
 }
 
-caption, th {
-	font-family: var(--font-heading);
-	font-weight: bold;
+caption,
+th {
+    font-family: var(--font-heading);
+    font-weight: bold;
 }
 
-caption, th, td {
-	padding: 0.25rem 0.75rem;
-	text-align: start;
+caption,
+th,
+td {
+    padding: 0.25rem 0.75rem;
+    text-align: start;
 }
 
 td {
-	&:focus-within {
-		background-color: var(--surface);
-	}
+    &:focus-within {
+        background-color: var(--raised-subtle);
+    }
 
-	&:hover {
-		background-color: var(--surface);
-	}
+    &:hover {
+        background-color: var(--raised-subtle);
+    }
 }
 
 strong {
-	font-weight: 550;
+    font-weight: 550;
 
-	&::selection {
-		background-color: var(--heading);
-	}
+    &::selection {
+        background-color: var(--heading);
+    }
 }
 
 kbd {
-	font-size: 1rem;
-	background-color: var(--link);
-	padding: 0.2rem;
-	margin: 0 0.125rem;
-	border-radius: 0.2rem;
-	color: var(--background);
-	box-shadow: 0.125rem 0.125rem var(--accent);
-	font-family: var(--font-mono);
+    font-size: 1rem;
+    background-color: var(--link);
+    padding: 0.2rem;
+    margin: 0 0.125rem;
+    border-radius: 0.2rem;
+    color: var(--background);
+    box-shadow: 0.125rem 0.125rem var(--accent);
+    font-family: var(--font-mono);
 
-	&::selection {
-		color: var(--foreground);
-	}
+    &::selection {
+        color: var(--foreground);
+    }
 }
 
 .text-container :nth-child(1) {
-	margin-block-start: 0;
+    margin-block-start: 0;
 }

@@ -102,7 +102,7 @@
     }
 
     :host .grid-88x31 {
-        background-color: var(--surface);
+        background-color: var(--raised-medium);
         border: 3px outset var(--accent);
         display: flex;
         flex-flow: row wrap;

@@ -2,7 +2,7 @@
 /* (Then modified by hand) */
 
 pre {
-  background: var(--surface-darker);
+  background: var(--lowered);
   border: 2px solid var(--accent);
   hyphens: none;
   line-height: 1.15;
@@ -31,7 +31,7 @@ code *::selection {
 }
 
 :not(pre) > code {
-  background-color: var(--surface);
+  background-color: var(--raised-medium);
   border-radius: 0.25rem;
   padding: 0.15rem;
 }
