@@ -5,37 +5,29 @@ description: Andrew Sherman's website
 
 # Andrew Sherman
 
-I'm **Andrew**, a software developer and curious person in New York City. Learn more [about me](/about/#human), or contact me at [a@ndr.ooo](mailto:a@ndr.ooo).
-
-Happy [Weird Web October](/weird/)!
+I'm **Andrew**, a software developer, gardener, and curious person in New York City. Learn more [about me](/about/#human), or contact me at [a@ndr.ooo](mailto:a@ndr.ooo). I sometimes collect things on [Are.na](https://www.are.na/andrew-sherman) too.
 
 {% assign latestPost = collections.post.last %}
 
-**Latest post:** [{{latestPost.data.title}}]({{latestPost.url}}) - {{latestPost.date | niceDate}}
-
-[See older posts...](/posts)
-
----
-
-## Right now...
-
-{% assign latestNow = collections.now.last %}
-
-{{latestNow.content}}
-
-{% render "iam-table", iam: latestNow.data.iam %}
-
-{{latestNow.date | niceDate}} - [see older updates](/now/)
+<section-card>
+    <h2>
+        Latest:
+        <a href="{{latestPost.url}}">
+            {{latestPost.data.title}}
+        </a>
+    </h2>
+    <p class="subtitle">{{latestPost.date | niceDate}}</p>
+</section-card>
 
 <section-card title="Making websites" src="/website-stuff.svg" alt="Pixelated doodle of a paintbrush on a globe inside a web browser." href="/web/">
 
-A collection of resources and inspiration for personal or hobby websites
+My collection of inspiration, tools, and assets for making nice websites.
 
 </section-card>
 
 <section-card title="Web accessibility" src="/a11y.svg" alt="Pixelated doodle of a person surrounded by assistive technologies and representations of web browsing." href="/accessibility/">
 
-A collection of resources for building websites which are accessible to everyone!
+Articles and other resources about building websites which are accessible to everyone!
 
 </section-card>
 
