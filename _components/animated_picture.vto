@@ -1,10 +1,10 @@
 {{ if animatedSrc }}
     <picture>
-        <source srcset="{{ src }}" media="(prefers-reduced-motion: reduce)" />
-        <img src="{{ animatedSrc }}" alt="{{ alt }}" />
+        <source srcset="{{ src }}" media="(prefers-reduced-motion: reduce)" width="{{ width }}" height="{{ height }}" />
+        <img src="{{ animatedSrc }}" alt="{{ alt }}" width="{{ width }}" height="{{ height }}" />
     </picture>
 {{ else }}
     <picture>
-        <img src="{{ src }}" alt="{{ alt }}" />
+        <img src="{{ src }}" alt="{{ alt }}" width="{{ width }}" height="{{ height }}" />
     </picture>
 {{ /if }}
