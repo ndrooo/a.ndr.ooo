@@ -199,4 +199,5 @@ kbd {
 .rc-scout-icon {
     height: 1em;
     padding-inline-end: 0.5rem;
+    vertical-align: baseline;
 }

@@ -5,18 +5,29 @@ main-footer {
 main-footer footer {
     display: flex;
     flex-direction: column;
-    gap: 1.5rem;
+    gap: 1rem;
     align-items: stretch;
     align-content: center;
+    > * {
+        margin-inline: auto;
+    }
 }
 
-main-footer footer > * {
-    margin-inline: auto;
+main-footer .links {
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    > * {
+        margin-inline: auto;
+    }
 }
 
 main-footer a {
     text-align: center;
-    min-inline-size: 2rem;
+    min-inline-size: 3rem;
+    line-height: 3rem;
+    display: inline-block;
+    padding-inline: 0.25rem;
 }
 
 main-footer .grid-88x31 {
