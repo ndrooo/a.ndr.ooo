@@ -19,7 +19,7 @@ I'm **Andrew**, a software developer, gardener, and curious person in New York C
 
 {{ comp link_card }}
 {{ slot media }}
-![Doodle of a paintbrush on a globe inside a web browser.](/doodles/website-stuff.svg)
+<img src="/doodles/website-stuff.svg" alt="Doodle of a paintbrush on a globe inside a web browser." width="256" height="256" />
 {{ /slot }}
 ## [Making websites](/web/)
 
@@ -28,7 +28,7 @@ My collection of inspiration, tools, and assets for making nice websites.
 
 {{ comp link_card }}
 {{ slot media }}
-![Doodle of a person surrounded by assistive technologies and representations of web browsing.](/doodles/a11y.svg)
+<img src="/doodles/a11y.svg" alt="Doodle of a person surrounded by assistive technologies and representations of web browsing." width="256" height="256" />
 {{ /slot }}
 ## [Web accessibility](/accessibility/)
 
@@ -37,7 +37,7 @@ Articles and other resources about building websites which are accessible to eve
 
 {{ comp link_card }}
 {{ slot media }}
-![Doodle of a collection of NYC-related places and images.](/doodles/nyc-ephemera.svg)
+<img src="/doodles/nyc-ephemera.svg" alt="Doodle of a collection of NYC-related places and images." width="256" height="256" />
 {{ /slot }}
 ## [NYC ephemera](/nyc-ephemera/)
 
