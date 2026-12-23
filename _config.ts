@@ -1,6 +1,7 @@
 import lume from "@lumeland/lume";
 import prism from "@lumeland/plugin-prism";
 import validateHtml from "@lumeland/plugin-validate-html";
+import inline from "@lumeland/plugin-inline";
 import lumeCms from "@lumeland/plugin-cms";
 import cms from "./_cms.ts";
 import dayjs from "dayjs";
@@ -14,6 +15,7 @@ import "prismjs/components/prism-python.js";
 const site = lume();
 site.use(prism());
 site.use(validateHtml());
+site.use(inline());
 site.use(lumeCms({ cms }));
 site.add("styles", ".");
 site.add("static", ".");

@@ -19,6 +19,7 @@
     "@lumeland/ssx": "^0.1.16"
   },
   "devDependencies": {
+    "@lumeland/plugin-inline": "^1.0.0",
     "@lumeland/plugin-prism": "^1.0.0",
     "dayjs": "^1.11.23",
     "prismjs": "^1.30.0"
