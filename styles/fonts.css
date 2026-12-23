@@ -42,12 +42,16 @@
     font-family: "Fraunces";
     font-style: normal;
     font-display: swap;
-    src: local(""), url("/fonts/Fraunces-SOFT,WONK,opsz,wght.ttf");
+    src:
+        local(""),
+        url("/fonts/Fraunces--latin_basic.woff2") format("woff2");
 }
 
 @font-face {
     font-family: "Fraunces";
     font-style: italic;
     font-display: swap;
-    src: local(""), url("/fonts/Fraunces-Italic-SOFT,WONK,opsz,wght.ttf");
+    src:
+        local(""),
+        url("/fonts/Fraunces-Italic--latin_basic.woff2") format("woff2");
 }
