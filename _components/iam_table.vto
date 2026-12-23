@@ -1,0 +1,9 @@
+<table>
+    <caption>I am...</caption>
+    {{ for item of iam }}
+        <tr>
+            <td>{{- item.gerund |> md -}}</td>
+            <td>{{- item.subject |> md -}}</td>
+        </tr>
+    {{ /for }}
+</table>

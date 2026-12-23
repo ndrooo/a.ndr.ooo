@@ -1,40 +1,47 @@
 ---
 title: a.ndr.ooo
 description: Andrew Sherman's website
+layout: base.vto
 ---
 
 # Andrew Sherman
 
 I'm **Andrew**, a software developer, gardener, and curious person in New York City. Learn more [about me](/about/#human), or contact me at [a@ndr.ooo](mailto:a@ndr.ooo). I sometimes collect things on [Are.na](https://www.are.na/andrew-sherman) too.
 
-{% assign latestPost = collections.post.last %}
+{{ set latestPost = search.pages("post").reverse()[0] }}
 
-<section-card>
-    <h2>
-        Latest:
-        <a href="{{latestPost.url}}">
-            {{latestPost.data.title}}
-        </a>
-    </h2>
-    <p class="subtitle">{{latestPost.date | niceDate}}</p>
-</section-card>
+{{ comp link_card }}
+## Latest: [{{ latestPost.title }}]({{ latestPost.url }})
 
-<section-card title="Making websites" src="/website-stuff.svg" alt="Pixelated doodle of a paintbrush on a globe inside a web browser." href="/web/">
+{{ latestPost.date |> niceDate }}
+{.subtitle}
+{{ /comp }}
+
+{{ comp link_card }}
+{{ slot media }}
+![Doodle of a paintbrush on a globe inside a web browser.](/doodles/website-stuff.svg)
+{{ /slot }}
+## [Making websites](/web/)
 
 My collection of inspiration, tools, and assets for making nice websites.
+{{ /comp }}
 
-</section-card>
-
-<section-card title="Web accessibility" src="/a11y.svg" alt="Pixelated doodle of a person surrounded by assistive technologies and representations of web browsing." href="/accessibility/">
+{{ comp link_card }}
+{{ slot media }}
+![Doodle of a person surrounded by assistive technologies and representations of web browsing.](/doodles/a11y.svg)
+{{ /slot }}
+## [Web accessibility](/accessibility/)
 
 Articles and other resources about building websites which are accessible to everyone!
+{{ /comp }}
 
-</section-card>
-
-<section-card title="NYC ephemera" src="/nyc-ephemera.png" alt="Pixelated doodle of a collection of NYC-related things: the Keano eye-in-pyramid, the Chrysler building and AT&T long lines building, a Redbird train, the parks department logo, a pigeon and a rat." href="/nyc-ephemera/">
+{{ comp link_card }}
+{{ slot media }}
+![Doodle of a collection of NYC-related places and images.](/doodles/nyc-ephemera.png)
+{{ /slot }}
+## [NYC ephemera](/nyc-ephemera/)
 
 Links to odd or unique things I've learned about New York City
+{{ /comp }}
 
-</section-card>
-
-<main-footer />
+{{ comp main_footer { badges } / }}

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>{{ title }} | WWO | a.ndr.ooo</title>
+
+        <link rel="stylesheet" href="/fonts.css" />
+        <link rel="stylesheet" href="/weird.css" />
+        <link rel="stylesheet" href="/style.css" />
+
+        <link
+            rel="preload"
+            as="fetch"
+            href="https://octothorp.es/?uri=https://a.ndr.ooo{{ url }}"
+        />
+        <link rel="octo:octothorpes" href="weirdweboctober" />
+        <link rel="octo:octothorpes" href="{{ title }}" />
+
+        {{ if description }}
+            <meta name="description" content="{{ description }}" />
+            <meta property="og:description" content="{{ description }}" />
+        {{ /if }}
+
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://a.ndr.ooo{{ url }}" />
+        <meta
+            property="og:title"
+            content="{{ title }} | Weird Web October | a.ndr.ooo"
+        />
+        {{ if preview }}
+            <meta
+                property="og:image"
+                content="https://a.ndr.ooo/previews/{{ preview }}"
+            />
+        {{ /if }}
+    </head>
+    <body>
+        <div class="content-box">
+            <header>
+                <nav>
+                    <ul>
+                        <li>
+                            {{ set prev = getPrevWWOPage(title, wwo.oct2026) }}
+                            {{ if prev }}
+                                <a
+                                    href="{{ prev.url }}"
+                                    class="button"
+                                >
+                                    &larr; {{ prev.title }}
+                                </a>
+                            {{ else }}
+                                <div class="spacer"></div>
+                            {{ /if }}
+                        </li>
+                        <li>
+                            {{ title }} |
+                            <a href="/weird">Weird Web October</a>
+                            {{ year }} |
+                            <a href="/">a.ndr.ooo</a>
+                        </li>
+                        <li>
+                            {{ set next = getNextWWOPage(title, wwo.oct2026) }}
+                            {{ if next }}
+                                <a
+                                    href="{{ next.url }}"
+                                    class="button"
+                                >
+                                    &rarr; {{ next.title }}
+                                </a>
+                            {{ else }}
+                                <div class="spacer"></div>
+                            {{ /if }}
+                        </li>
+                    </ul>
+                </nav>
+            </header>
+            <main>{{ content }}</main>
+        </div>
+        <script
+            data-goatcounter="https://ndrooo.goatcounter.com/count"
+            async
+            src="//gc.zgo.at/count.js"
+        ></script>
+    </body>
+</html>

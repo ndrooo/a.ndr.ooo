@@ -1,0 +1,31 @@
+main-footer {
+    display: contents;
+}
+
+main-footer footer {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    align-items: stretch;
+    align-content: center;
+}
+
+main-footer footer > * {
+    margin-inline: auto;
+}
+
+main-footer a {
+    text-align: center;
+    min-inline-size: 2rem;
+}
+
+main-footer .grid-88x31 {
+    background-color: var(--raised-medium);
+    border: 3px outset var(--accent);
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    max-width: 30rem;
+    padding: 0.5rem;
+}

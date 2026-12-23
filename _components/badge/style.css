@@ -1,0 +1,65 @@
+badge-8831 {
+    display: contents;
+    --scale: 1.25;
+    --focus-zoom: 1.5;
+
+    picture {
+        display: block;
+        image-rendering: pixelated;
+        img {
+            display: block;
+            height: 100%;
+            width: 100%;
+        }
+    }
+}
+
+badge-8831 > * {
+    width: calc(88px * var(--scale));
+    height: calc(31px * var(--scale));
+}
+
+badge-8831 a {
+    --shadow-size: 2px;
+    --shadow-color: transparent;
+    display: block;
+
+    picture {
+        position: relative;
+        filter: drop-shadow(
+                var(--shadow-size) var(--shadow-size) 0 var(--shadow-color)
+            )
+            drop-shadow(
+                calc(-1 * var(--shadow-size)) var(--shadow-size) 0
+                    var(--shadow-color)
+            )
+            drop-shadow(
+                var(--shadow-size) calc(-1 * var(--shadow-size)) 0
+                    var(--shadow-color)
+            )
+            drop-shadow(
+                calc(-1 * var(--shadow-size)) calc(-1 * var(--shadow-size))
+                    0 var(--shadow-color)
+            );
+    }
+
+    &:focus-visible {
+        --shadow-color: var(--foreground);
+        --offset: calc(calc(var(--focus-zoom) - 1) / 2);
+        z-index: 1;
+        picture {
+            top: calc(-31px * var(--scale) * var(--offset));
+            left: calc(-88px * var(--scale) * var(--offset));
+            width: calc(88px * var(--scale) * var(--focus-zoom));
+            height: calc(31px * var(--scale) * var(--focus-zoom));
+        }
+    }
+
+    &:hover {
+        --shadow-color: var(--heading);
+    }
+
+    &:hover:focus-visible {
+        --shadow-color: var(--heading);
+    }
+}

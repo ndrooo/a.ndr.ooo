@@ -1,5 +1,5 @@
 ---
-layout: base.webc
+layout: base.vto
 override:tags: []
 title: Weird Web October | a.ndr.ooo
 ---
@@ -15,14 +15,16 @@ title: Weird Web October | a.ndr.ooo
 <h2>October 2026</h2>
 
 <ol class="wwo-list">
-    <li webc:for="name of wwo2026">
-        <a
-            webc:if="getPage(name, collections.wwo)"
-            @text="name"
-            :href="getPage(name, collections.wwo).url"
-        ></a>
-        <span webc:else @text="name"></span>
-    </li>
+    {{ for name of wwo.oct2026 }}
+        <li>
+            {{ set page = getPage(name, search.pages("wwo")) }}
+            {{ if page }}
+                <a href="{{ page.url }}">{{ name }}</a>
+            {{ else }}
+                <span>{{ name }}</span>
+            {{ /if }}
+        </li>
+    {{ /for }}
 </ol>
 
 <style>

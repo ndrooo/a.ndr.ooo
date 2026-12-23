@@ -1,5 +1,5 @@
 "$schema" = "https://open-api.netlify.com/netlify.schema.json"
 
 [build]
-publish = "public"
+publish = "_site"
 command = "npm run build"

@@ -201,3 +201,8 @@ kbd {
 .text-container :nth-child(1) {
     margin-block-start: 0;
 }
+
+.rc-scout-icon {
+    height: 1em;
+    padding-inline-end: 0.5rem;
+}

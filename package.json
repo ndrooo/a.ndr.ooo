@@ -1,25 +1,26 @@
 {
   "name": "a.ndr.ooo",
-  "version": "1.0.0",
-  "main": "index.js",
-  "scripts": {
-    "serve": "npx @11ty/eleventy --serve",
-    "dev": "npx @11ty/eleventy --serve",
-    "build": "npx @11ty/eleventy"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
   "type": "module",
+  "allowScripts": {
+    "esbuild": false,
+    "fsevents": false,
+    "@parcel/watcher": false
+  },
+  "scripts": {
+    "serve": "lume build -s",
+    "build": "lume build"
+  },
   "dependencies": {
-    "@11ty/eleventy": "^3.1.2",
-    "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2",
-    "@11ty/eleventy-plugin-webc": "^0.11.2",
-    "yaml": "^2.8.0"
+    "@lumeland/cms": "^1.1.0",
+    "@lumeland/core": "^1.1.0",
+    "@lumeland/lume": "^4.0.3",
+    "@lumeland/plugin-cms": "^1.0.1",
+    "@lumeland/plugin-validate-html": "^1.0.0",
+    "@lumeland/ssx": "^0.1.16"
   },
   "devDependencies": {
-    "dayjs": "^1.11.21",
-    "markdown-it-attrs": "^4.3.1"
+    "@lumeland/plugin-prism": "^1.0.0",
+    "dayjs": "^1.11.23",
+    "prismjs": "^1.30.0"
   }
 }

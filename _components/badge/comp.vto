@@ -1,0 +1,17 @@
+{{ set image }}
+    {{- comp animated_picture {
+      src: '/badges/' + src,
+      animatedSrc: animatedSrc ? '/static/88x31/' + animatedSrc : '',
+      alt: alt,
+    } / -}}
+{{ /set }}
+
+<badge-8831>
+    {{ if href }}
+        <a href="{{ href }}">
+            {{- image -}}
+        </a>
+    {{ else }}
+        {{- image -}}
+    {{ /if }}
+</badge-8831>

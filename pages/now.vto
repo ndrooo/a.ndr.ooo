@@ -1,0 +1,9 @@
+<h1>What I am doing now</h1>
+
+<p>This is a <a href="https://indieweb.org/now">now page</a> with short and wildly sporadic updates on what I'm up to.</p>
+
+{{ for now of search.pages('now').reverse() }}
+    <h2>{{ now.date |> niceDate }}</h2>
+    {{ now.content |> vto |> md}}
+    {{ comp iam_table { iam: now.iam } / }}
+{{ /for }}

@@ -1,0 +1,26 @@
+basename: ../
+layout: base.vto
+urls:
+  rcscout: "https://www.recurse.com/scout/click?t=9f3a0a3064d8c13d07a00e5414eace20"
+badges:
+  - src: queercoding.png
+    alt: you're telling me a queer coded this
+  - src: graphicdesign.png
+    alt: Frog clipart next to the phrase 'graphic design is my passion'
+  - src: brainmade.png
+    alt: An icon of a sprout inside a head and the text 'brainmade.org'
+    href: https://brainmade.org
+  - src: inat.png
+    alt: Logo for iNaturalist
+    href: https://www.inaturalist.org/people/androoo
+  - src: netscapebroken.png
+    alt: The Netscape broken image icon
+  - src: rc.png
+    alt: The Recurse Center logo
+    href: https://www.recurse.com/scout/click?t=9f3a0a3064d8c13d07a00e5414eace20
+  - src: octothorpes.png
+    alt: Octothorpes logo
+    href: https://octothorp.es/
+  - src: weirdweb.png
+    alt: Weird Web October!
+    href: /weird/
