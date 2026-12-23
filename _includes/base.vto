@@ -10,9 +10,9 @@
         <link rel="stylesheet" href="/fonts.css" />
         <link rel="stylesheet" href="/code.css" />
 
-        <style webc:keep @raw="getBundle('css')"></style>
-
-        <meta webc:if="description" name="description" :content="description" />
+        {{ if description }}
+            <meta name="description" content="{{ description }}" />
+        {{ /if }}
     </head>
     <body>
         <div class="content-box">
