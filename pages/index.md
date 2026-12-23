@@ -37,7 +37,7 @@ Articles and other resources about building websites which are accessible to eve
 
 {{ comp link_card }}
 {{ slot media }}
-![Doodle of a collection of NYC-related places and images.](/doodles/nyc-ephemera.png)
+![Doodle of a collection of NYC-related places and images.](/doodles/nyc-ephemera.svg)
 {{ /slot }}
 ## [NYC ephemera](/nyc-ephemera/)
 
