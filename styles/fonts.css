@@ -55,3 +55,26 @@
         local(""),
         url("/fonts/Fraunces-Italic--latin_basic.woff2") format("woff2");
 }
+
+:root {
+    --font: "Atkinson Next", sans-serif;
+    --font-mono: "Atkinson Mono", monospace;
+    --font-heading: "Fraunces", serif;
+}
+
+body {
+    font-family: var(--font);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-heading);
+}
+
+code {
+    font-family: var(--font-mono);
+}
